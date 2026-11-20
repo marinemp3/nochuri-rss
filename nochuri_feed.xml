@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 13 Nov 2026 13:21:17 +0000</lastBuildDate>
-    <item>
-      <title>利上げ継続を支持する経済状況～中間選挙は民主党優勢で最終盤へ～</title>
-      <link>https://www.nochuri.co.jp/report/pdf/watch202611-02.pdf</link>
-      <description>編著者佐古佳史 のレポート（2026/11/01） [媒体: 媒体経済金融ウォッチ]</description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>追加利上げは12 月に見送り～消費者物価上昇率は再び2％ 台、先行きさらに加速へ～</title>
-      <link>https://www.nochuri.co.jp/report/pdf/watch202611-01.pdf</link>
-      <description>編著者南武志 のレポート（2026/11/01） [媒体: 媒体経済金融ウォッチ]</description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Fri, 20 Nov 2026 14:17:18 +0000</lastBuildDate>
     <item>
       <title>今月の経済金融情勢　2026年10月29日号</title>
       <link>https://www.nochuri.co.jp/topics/pdf/topics20261029.pdf</link>
@@ -67,6 +55,18 @@
       <link>https://www.nochuri.co.jp/weekly/pdf/flash20261111-01.pdf</link>
       <description>編著者佐古佳史 のレポート（2026/11/11） [媒体: 媒体経済金融フラッシュ]</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>経済金融フラッシュ26-49 「（中国）10月の主要経済指標は下振れ、景気回復の勢いに陰り」</title>
+      <link>https://www.nochuri.co.jp/weekly/pdf/flash20261117.pdf</link>
+      <description>編著者王雷軒（Wang Leixuan） のレポート（2026/11/17） [媒体: 媒体経済金融フラッシュ]</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026～27年度改訂経済見通し</title>
+      <link>https://www.nochuri.co.jp/topics/pdf/topics20261120.pdf</link>
+      <description>編著者農林中金総合研究所リサーチ＆ソリューション第１部 のレポート（2026/11/20） [媒体: 媒体経済見通し]</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
