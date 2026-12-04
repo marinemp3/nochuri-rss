@@ -7,25 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 27 Nov 2026 15:28:48 +0000</lastBuildDate>
-    <item>
-      <title>経済金融フラッシュ26-46 「（中国）内需の弱さを背景に低位で推移する消費者物価と、海外要因で高止まりする生産者物価」</title>
-      <link>https://www.nochuri.co.jp/weekly/pdf/flash20261110.pdf</link>
-      <description>編著者王雷軒（Wang Leixuan） のレポート（2026/11/10） [媒体: 媒体経済金融フラッシュ]</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>長雨による物価上昇と食料品の消費税減税の行方</title>
-      <link>https://www.nochuri.co.jp/report/pdf/nri2611re8.pdf</link>
-      <description>編著者古江晋也 のレポート（2026/11/10） [媒体: 媒体農中総研 調査と情報]</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>経済金融フラッシュ26-48 「（中国）10月の輸出は鈍化も堅調さを維持、輸入は価格上昇で高い伸び」</title>
-      <link>https://www.nochuri.co.jp/weekly/pdf/flash20261111-02.pdf</link>
-      <description>編著者王雷軒（Wang Leixuan） のレポート（2026/11/11） [媒体: 媒体経済金融フラッシュ]</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 14:03:23 +0000</lastBuildDate>
     <item>
       <title>経済金融フラッシュ26-47 「（米国）高止まりが続く10月消費者物価指数」</title>
       <link>https://www.nochuri.co.jp/weekly/pdf/flash20261111-01.pdf</link>
@@ -67,6 +49,24 @@
       <link>https://www.nochuri.co.jp/topics/pdf/topics20261127.pdf</link>
       <description>編著者農林中金総合研究所リサーチ＆ソリューション第１部 のレポート（2026/11/27） [媒体: 媒体今月の経済・金融情勢]</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>経済の長期的な力</title>
+      <link>https://www.nochuri.co.jp/report/pdf/n2612dan.pdf</link>
+      <description>編著者土谷晃浩 のレポート（2026/12/01） [媒体: 媒体農林金融]</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>経済金融フラッシュ26-50 「（中国）11月のPMIは小幅改善も、企業景況感はなお弱い」</title>
+      <link>https://www.nochuri.co.jp/weekly/pdf/flash20261201.pdf</link>
+      <description>編著者王雷軒（Wang Leixuan） のレポート（2026/12/01） [媒体: 媒体経済金融フラッシュ]</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>経済金融フラッシュ26-51　「（日本）日銀短観12月調査の見通し」</title>
+      <link>https://www.nochuri.co.jp/weekly/pdf/flash20261203.pdf</link>
+      <description>編著者南武志 のレポート（2026/12/03） [媒体: 媒体経済金融フラッシュ]</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
