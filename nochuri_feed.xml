@@ -7,37 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:32:45 +0000</lastBuildDate>
-    <item>
-      <title>今月の経済金融情勢　2026年11月27日号</title>
-      <link>https://www.nochuri.co.jp/topics/pdf/topics20261127.pdf</link>
-      <description>編著者農林中金総合研究所リサーチ＆ソリューション第１部 のレポート（2026/11/27） [媒体: 媒体今月の経済・金融情勢]</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>経済の長期的な力</title>
-      <link>https://www.nochuri.co.jp/report/pdf/n2612dan.pdf</link>
-      <description>編著者土谷晃浩 のレポート（2026/12/01） [媒体: 媒体農林金融]</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>経済金融フラッシュ26-50 「（中国）11月のPMIは小幅改善も、企業景況感はなお弱い」</title>
-      <link>https://www.nochuri.co.jp/weekly/pdf/flash20261201.pdf</link>
-      <description>編著者王雷軒（Wang Leixuan） のレポート（2026/12/01） [媒体: 媒体経済金融フラッシュ]</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>経済金融フラッシュ26-51　「（日本）日銀短観12月調査の見通し」</title>
-      <link>https://www.nochuri.co.jp/weekly/pdf/flash20261203.pdf</link>
-      <description>編著者南武志 のレポート（2026/12/03） [媒体: 媒体経済金融フラッシュ]</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>2026～27年度改訂経済見通し（2次QE後の改訂）</title>
-      <link>https://www.nochuri.co.jp/topics/pdf/topics20261208.pdf</link>
-      <description>編著者農林中金総合研究所リサーチ＆ソリューション第１部 のレポート（2026/12/08） [媒体: 媒体経済見通し]</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 12:31:08 +0000</lastBuildDate>
     <item>
       <title>経済金融フラッシュ26-52 「（米国）11月の雇用は減少も、利上げ路線継続へ」</title>
       <link>https://www.nochuri.co.jp/weekly/pdf/flash20261208.pdf</link>
@@ -67,6 +37,36 @@
       <link>https://www.nochuri.co.jp/weekly/pdf/flash20261216.pdf</link>
       <description>編著者王雷軒（Wang Leixuan） のレポート（2026/12/16） [媒体: 媒体経済金融フラッシュ]</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>経済運営方針を踏まえ、27年は小幅減速にとどまる～全人代で示される成長目標と財政政策の内容等に注目～</title>
+      <link>https://www.nochuri.co.jp/report/pdf/watch202701-3.pdf</link>
+      <description>編著者王雷軒（Wang Leixuan） のレポート（2027/01/01） [媒体: 媒体経済金融ウォッチ]</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>AI ブーム継続で好調な米国経済～27年は複数回利上げへ～</title>
+      <link>https://www.nochuri.co.jp/report/pdf/watch202701-2.pdf</link>
+      <description>編著者佐古佳史 のレポート（2027/01/01） [媒体: 媒体経済金融ウォッチ]</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>12月会合で政策金利は1.5％へ引上げ～27年初頭に物価上昇率は3％台半ばへ高まる可能性～</title>
+      <link>https://www.nochuri.co.jp/report/pdf/watch202701-1.pdf</link>
+      <description>編著者南武志 のレポート（2027/01/01） [媒体: 媒体経済金融ウォッチ]</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>経済金融フォーカス26-07　「内需拡大を重視する2027年の中国経済運営～「中央経済工作会議」のポイントと財政政策の予想～」</title>
+      <link>https://www.nochuri.co.jp/genba/pdf/focus20261224.pdf</link>
+      <description>編著者王雷軒（Wang Leixuan） のレポート（2026/12/24） [媒体: 媒体経済金融フォーカス]</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>今月の経済金融情勢　2026年12月24日号</title>
+      <link>https://www.nochuri.co.jp/topics/pdf/topics20261224.pdf</link>
+      <description>編著者農林中金総合研究所リサーチ＆ソリューション第１部 のレポート（2026/12/24） [媒体: 媒体今月の経済・金融情勢]</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
